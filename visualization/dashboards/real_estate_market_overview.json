@@ -1,0 +1,132 @@
+{
+  "dashboard_title": "Real Estate Market Overview",
+  "description": "A comprehensive overview of the real estate market based on real-time transaction data",
+  "css": "",
+  "slug": "real-estate-market-overview",
+  "uuid": "c23c32be-0e99-4d5a-9d0a-8c6b8d74a766",
+  "position": {
+    "CHART-avg_price_by_city": {
+      "children": [],
+      "id": "CHART-avg_price_by_city",
+      "meta": {
+        "chartId": 1,
+        "height": 50,
+        "sliceName": "Average Price by City",
+        "width": 6
+      },
+      "type": "CHART"
+    },
+    "CHART-transaction_count_by_type": {
+      "children": [],
+      "id": "CHART-transaction_count_by_type",
+      "meta": {
+        "chartId": 2,
+        "height": 50,
+        "sliceName": "Transaction Count by Property Type",
+        "width": 6
+      },
+      "type": "CHART"
+    },
+    "CHART-price_per_sqft_by_house_type": {
+      "children": [],
+      "id": "CHART-price_per_sqft_by_house_type",
+      "meta": {
+        "chartId": 3,
+        "height": 50,
+        "sliceName": "Average Price per Square Foot by House Type",
+        "width": 6
+      },
+      "type": "CHART"
+    },
+    "CHART-price_distribution": {
+      "children": [],
+      "id": "CHART-price_distribution",
+      "meta": {
+        "chartId": 4,
+        "height": 50,
+        "sliceName": "Price Distribution",
+        "width": 6
+      },
+      "type": "CHART"
+    },
+    "CHART-geo_distribution": {
+      "children": [],
+      "id": "CHART-geo_distribution",
+      "meta": {
+        "chartId": 5,
+        "height": 50,
+        "sliceName": "Geographic Distribution of Properties",
+        "width": 12
+      },
+      "type": "CHART"
+    },
+    "HEADER_1": {
+      "id": "HEADER_1",
+      "meta": {
+        "text": "Market Overview"
+      },
+      "type": "HEADER"
+    },
+    "HEADER_2": {
+      "id": "HEADER_2",
+      "meta": {
+        "text": "Geographic Analysis"
+      },
+      "type": "HEADER"
+    },
+    "ROOT_ID": {
+      "children": [
+        "HEADER_1",
+        "ROW_1",
+        "ROW_2",
+        "HEADER_2",
+        "ROW_3"
+      ],
+      "id": "ROOT_ID",
+      "type": "ROOT"
+    },
+    "ROW_1": {
+      "children": [
+        "CHART-avg_price_by_city",
+        "CHART-transaction_count_by_type"
+      ],
+      "id": "ROW_1",
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      },
+      "type": "ROW"
+    },
+    "ROW_2": {
+      "children": [
+        "CHART-price_per_sqft_by_house_type",
+        "CHART-price_distribution"
+      ],
+      "id": "ROW_2",
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      },
+      "type": "ROW"
+    },
+    "ROW_3": {
+      "children": [
+        "CHART-geo_distribution"
+      ],
+      "id": "ROW_3",
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      },
+      "type": "ROW"
+    }
+  },
+  "metadata": {
+    "timed_refresh_immune_slices": [],
+    "expanded_slices": {},
+    "refresh_frequency": 30,
+    "default_filters": "{}",
+    "color_scheme": "supersetColors",
+    "label_colors": {},
+    "shared_label_colors": {},
+    "color_scheme_domain": []
+  },
+  "version": "1.0.0"
+}

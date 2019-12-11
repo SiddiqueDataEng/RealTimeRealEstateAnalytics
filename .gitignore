@@ -1,0 +1,68 @@
+# GitHub push script and environment files
+github_push.py
+github.env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+target/
+*.jar
+*.war
+
+# Temporary files
+*.tmp
+*.temp
+
+# Data files (large datasets)
+*.csv
+*.json
+*.parquet
+*.avro
+*.orc
+data/
+datasets/
+
+# Configuration files with sensitive data
+config/local/
+*.local
+__pycache__
+*.pyc

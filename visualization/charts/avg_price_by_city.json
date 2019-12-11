@@ -1,0 +1,113 @@
+{
+  "slice_name": "Average Price by City",
+  "viz_type": "bar",
+  "datasource": "real_estate_transaction_kstreams",
+  "datasource_name": "real_estate_transaction_kstreams",
+  "datasource_type": "table",
+  "params": {
+    "adhoc_filters": [],
+    "bar_stacked": false,
+    "bottom_margin": "auto",
+    "color_scheme": "supersetColors",
+    "columns": [],
+    "contribution": false,
+    "datasource": "real_estate_transaction_kstreams",
+    "granularity_sqla": "source_time",
+    "groupby": [
+      "city"
+    ],
+    "label_colors": {},
+    "metrics": [
+      {
+        "aggregate": "AVG",
+        "column": {
+          "column_name": "price",
+          "type": "LONG"
+        },
+        "expressionType": "SIMPLE",
+        "label": "Average Price"
+      }
+    ],
+    "order_bars": true,
+    "reduce_x_ticks": true,
+    "row_limit": 10,
+    "show_bar_value": true,
+    "show_controls": false,
+    "show_legend": true,
+    "slice_id": 1,
+    "time_grain_sqla": "P1D",
+    "time_range": "Last week",
+    "time_range_endpoints": [
+      "inclusive",
+      "exclusive"
+    ],
+    "url_params": {},
+    "viz_type": "bar",
+    "x_axis_label": "City",
+    "x_ticks_layout": "auto",
+    "y_axis_format": "$,.2f",
+    "y_axis_label": "Average Price"
+  },
+  "query_context": {
+    "datasource": {
+      "id": 1,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "time_range": "Last week",
+        "granularity": "source_time",
+        "filters": [],
+        "extras": {
+          "time_grain_sqla": "P1D",
+          "time_range_endpoints": [
+            "inclusive",
+            "exclusive"
+          ],
+          "having": "",
+          "having_druid": [],
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [
+          "city"
+        ],
+        "metrics": [
+          {
+            "aggregate": "AVG",
+            "column": {
+              "column_name": "price",
+              "type": "LONG"
+            },
+            "expressionType": "SIMPLE",
+            "label": "Average Price"
+          }
+        ],
+        "orderby": [
+          [
+            {
+              "aggregate": "AVG",
+              "column": {
+                "column_name": "price",
+                "type": "LONG"
+              },
+              "expressionType": "SIMPLE",
+              "label": "Average Price"
+            },
+            false
+          ]
+        ],
+        "annotation_layers": [],
+        "row_limit": 10,
+        "timeseries_limit": 0,
+        "order_desc": true,
+        "url_params": {},
+        "custom_params": {},
+        "custom_form_data": {}
+      }
+    ],
+    "result_format": "json",
+    "result_type": "full"
+  }
+}
